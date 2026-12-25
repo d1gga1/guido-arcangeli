@@ -4,7 +4,7 @@
    Si può modificare anche a mano: è JSON dentro window.GA_CONTENUTI.
    ============================================================ */
 window.GA_CONTENUTI = {
- "aggiornato": "2026-12-25T05:40:19.544Z",
+ "aggiornato": "2026-12-25T05:41:14.432Z",
  "momento": {
   "audio": "audio/verso-il-mare.mp3",
   "frase": "La nuova uscita con la Ex Novo Band: una ballata sotto la luna, verso il mare. Ascoltala subito qui oppure scaricala: brano completo, solo base o solo testo."
@@ -26,7 +26,7 @@ window.GA_CONTENUTI = {
   },
   {
    "titolo": "Disfruto  -  Amarte",
-   "autori": "Usfruto  ( Carla Morrison)  Amarte  ( Tasca  -  Donasoldi)",
+   "autori": "Disfruto  ( Carla Morrison)  Amarte  ( Tasca  -  Donasoldi)",
    "anno": 2026,
    "genere": "Rumba",
    "copertina": "covers/amarte-2.jpg",
