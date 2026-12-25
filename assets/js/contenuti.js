@@ -4,12 +4,26 @@
    Si può modificare anche a mano: è JSON dentro window.GA_CONTENUTI.
    ============================================================ */
 window.GA_CONTENUTI = {
- "aggiornato": "2026-12-15T06:04:11.281Z",
+ "aggiornato": "2026-12-25T05:38:28.193Z",
  "momento": {
   "audio": "audio/verso-il-mare.mp3",
   "frase": "La nuova uscita con la Ex Novo Band: una ballata sotto la luna, verso il mare. Ascoltala subito qui oppure scaricala: brano completo, solo base o solo testo."
  },
  "brani": [
+  {
+   "titolo": "Uno  Per  Uno  - Armonia",
+   "autori": "Uno Per Uno  (Bortoluzzi)  - Armonia  (Mattarelli)",
+   "anno": 2026,
+   "genere": "",
+   "copertina": "covers/armonia.jpg",
+   "audio": "audio/armonia.mp3",
+   "base": "audio/basi/armonia.mp3",
+   "testo": "",
+   "parole": "",
+   "download": 0,
+   "youtube": "",
+   "copertinaWeb": ""
+  },
   {
    "titolo": "Disfruto  -  Amarte",
    "autori": "Usfruto  ( Carla Morrison)  Amarte  ( Tasca  -  Donasoldi)",
