@@ -4,7 +4,7 @@
    Si può modificare anche a mano: è JSON dentro window.GA_CONTENUTI.
    ============================================================ */
 window.GA_CONTENUTI = {
- "aggiornato": "2026-12-25T05:49:48.565Z",
+ "aggiornato": "2026-12-25T05:58:29.179Z",
  "momento": {
   "audio": "audio/verso-il-mare.mp3",
   "frase": "La nuova uscita con la Ex Novo Band: una ballata sotto la luna, verso il mare. Ascoltala subito qui oppure scaricala: brano completo, solo base o solo testo."
@@ -12,12 +12,12 @@ window.GA_CONTENUTI = {
  "brani": [
   {
    "titolo": "Uno  Per  Uno  - Armonia",
-   "autori": "Uno Per Uno  (Bortoluzzi)  - Armonia  (Mattarelli)",
+   "autori": "",
    "anno": 2026,
    "genere": "",
    "copertina": "covers/armonia.jpg",
-   "audio": "",
-   "base": "audio/basi/armonia.mp3",
+   "audio": "audio/armonia-2.mp3",
+   "base": "",
    "testo": "",
    "parole": "",
    "download": 0,
