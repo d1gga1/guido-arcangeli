@@ -4,7 +4,7 @@
    Si può modificare anche a mano: è JSON dentro window.GA_CONTENUTI.
    ============================================================ */
 window.GA_CONTENUTI = {
- "aggiornato": "2026-12-26T04:48:04.145Z",
+ "aggiornato": "2026-12-26T04:48:59.825Z",
  "momento": {
   "audio": "audio/verso-il-mare.mp3",
   "frase": "La nuova uscita con la Ex Novo Band: una ballata sotto la luna, verso il mare. Ascoltala subito qui oppure scaricala: brano completo, solo base o solo testo."
@@ -293,21 +293,6 @@ window.GA_CONTENUTI = {
    "download": 422,
    "youtube": "",
    "pagina": "https://www.guidoarcangeli.com/audio/dopo-la-tempesta-un-cuore-non-hai/"
-  },
-  {
-   "titolo": "Cosa ti Aspetti da Me – Remix",
-   "autori": "",
-   "anno": 2019,
-   "genere": "Remix",
-   "copertina": "covers/cd-case-cover-template-200x200.jpg",
-   "copertinaWeb": "https://www.guidoarcangeli.com/wp-content/uploads/2019/03/cd-case-cover-template-200x200.jpg",
-   "audio": "audio/15-cosa-ti-aspetti-da-me-remix.mp3",
-   "base": "audio/basi/15-cosa-ti-aspetti-da-me-remix.mp3",
-   "testo": "audio/testi/15-cosa-ti-aspetti-da-me-remix.pdf",
-   "parole": "",
-   "download": 301,
-   "youtube": "",
-   "pagina": "https://www.guidoarcangeli.com/audio/cosa-ti-aspetti-da-me-remix/"
   },
   {
    "titolo": "Musica Che Resta – Remix",
