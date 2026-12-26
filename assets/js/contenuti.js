@@ -4,7 +4,7 @@
    Si può modificare anche a mano: è JSON dentro window.GA_CONTENUTI.
    ============================================================ */
 window.GA_CONTENUTI = {
- "aggiornato": "2026-12-26T00:25:44.795Z",
+ "aggiornato": "2026-12-26T00:29:41.440Z",
  "momento": {
   "audio": "audio/verso-il-mare.mp3",
   "frase": "La nuova uscita con la Ex Novo Band: una ballata sotto la luna, verso il mare. Ascoltala subito qui oppure scaricala: brano completo, solo base o solo testo."
@@ -42,7 +42,7 @@ window.GA_CONTENUTI = {
    "titolo": "Aria di casa mia – feat. Guido Arcangeli DJ",
    "autori": "S. Barbot – G. Donasoldi",
    "anno": 2026,
-   "genere": "Dance",
+   "genere": "Remix",
    "copertina": "covers/aria-di-casa-mia.jpg",
    "copertinaWeb": "",
    "audio": "audio/aria-di-casa-mia.mp3",
