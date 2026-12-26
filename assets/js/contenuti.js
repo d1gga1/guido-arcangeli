@@ -4,7 +4,7 @@
    Si può modificare anche a mano: è JSON dentro window.GA_CONTENUTI.
    ============================================================ */
 window.GA_CONTENUTI = {
- "aggiornato": "2026-12-26T04:16:09.844Z",
+ "aggiornato": "2026-12-26T04:31:22.558Z",
  "momento": {
   "audio": "audio/verso-il-mare.mp3",
   "frase": "La nuova uscita con la Ex Novo Band: una ballata sotto la luna, verso il mare. Ascoltala subito qui oppure scaricala: brano completo, solo base o solo testo."
@@ -895,6 +895,11 @@ window.GA_CONTENUTI = {
   }
  ],
  "galleria": [
+  {
+   "video": "galleria/video-my3x9g35-1.mp4",
+   "poster": "galleria/video-my3x9g35-1.jpg",
+   "titolo": ""
+  },
   {
    "youtube": "Iw5jiEtMtEY",
    "titolo": ""
