@@ -4,7 +4,7 @@
    Si può modificare anche a mano: è JSON dentro window.GA_CONTENUTI.
    ============================================================ */
 window.GA_CONTENUTI = {
- "aggiornato": "2026-12-26T04:49:41.173Z",
+ "aggiornato": "2026-12-26T04:51:43.985Z",
  "momento": {
   "audio": "audio/verso-il-mare.mp3",
   "frase": "La nuova uscita con la Ex Novo Band: una ballata sotto la luna, verso il mare. Ascoltala subito qui oppure scaricala: brano completo, solo base o solo testo."
@@ -791,19 +791,6 @@ window.GA_CONTENUTI = {
   }
  ],
  "serate": [
-  {
-   "id": "2026-10-30-happy-day",
-   "date": "2026-10-30",
-   "ora": "",
-   "titolo": "Dancing Happy Day",
-   "venue": "Dancing Happy Day",
-   "city": "San Giuliano Terme (PI)",
-   "note": "In consolle Guido Arcangeli & Barbara DJ",
-   "descrizione": "Venerdì sera al Dancing Happy Day di San Giuliano Terme, con Guido Arcangeli & Barbara DJ in consolle.",
-   "locandina": "eventi/2026-10-30-happy-day/locandina.jpg",
-   "foto": [],
-   "video": []
-  },
   {
    "id": "2026-10-27-papillon",
    "date": "2026-10-27",
