@@ -4,7 +4,7 @@
    Si può modificare anche a mano: è JSON dentro window.GA_CONTENUTI.
    ============================================================ */
 window.GA_CONTENUTI = {
- "aggiornato": "2026-12-26T00:01:14.852Z",
+ "aggiornato": "2026-12-26T00:19:16.386Z",
  "momento": {
   "audio": "audio/verso-il-mare.mp3",
   "frase": "La nuova uscita con la Ex Novo Band: una ballata sotto la luna, verso il mare. Ascoltala subito qui oppure scaricala: brano completo, solo base o solo testo."
@@ -18,8 +18,8 @@ window.GA_CONTENUTI = {
    "copertina": "covers/armonia.jpg",
    "audio": "audio/armonia-2.mp3",
    "base": "",
-   "testo": "",
-   "parole": "",
+   "testo": "audio/testi/armonia-2.pdf",
+   "parole": "\" Uno Per Uno\" nasce da una poesia di Roberta Bortoluzzi  partecipante al premio letterario \"Candia  Il Gioiello\" e remixato con l'inedito \"Armonia\"  prodotto e arrangiato da Luigi Mattarelli",
    "download": 0,
    "youtube": "",
    "copertinaWeb": ""
