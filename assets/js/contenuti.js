@@ -4,7 +4,7 @@
    Si può modificare anche a mano: è JSON dentro window.GA_CONTENUTI.
    ============================================================ */
 window.GA_CONTENUTI = {
- "aggiornato": "2026-12-26T04:47:22.260Z",
+ "aggiornato": "2026-12-26T04:48:04.145Z",
  "momento": {
   "audio": "audio/verso-il-mare.mp3",
   "frase": "La nuova uscita con la Ex Novo Band: una ballata sotto la luna, verso il mare. Ascoltala subito qui oppure scaricala: brano completo, solo base o solo testo."
@@ -758,21 +758,6 @@ window.GA_CONTENUTI = {
    "download": 536,
    "youtube": "",
    "pagina": "https://www.guidoarcangeli.com/audio/tema-di-laura-download/"
-  },
-  {
-   "titolo": "La Verdad (Bachata 2015)",
-   "autori": "",
-   "anno": 2015,
-   "genere": "Bachata",
-   "copertina": "covers/61b-PaTA6NL._SL500_AA280_-200x200.jpg",
-   "copertinaWeb": "https://www.guidoarcangeli.com/wp-content/uploads/2015/04/61b-PaTA6NL._SL500_AA280_-200x200.jpg",
-   "audio": "audio/46-la-verdad-bachata-2015.mp3",
-   "base": "audio/basi/46-la-verdad-bachata-2015.mp3",
-   "testo": "audio/testi/46-la-verdad-bachata-2015.pdf",
-   "parole": "",
-   "download": 516,
-   "youtube": "",
-   "pagina": "https://www.guidoarcangeli.com/audio/la-verdad-bachata-2015-download/"
   },
   {
    "titolo": "Arabo Felice (Cumbia 2015)",
